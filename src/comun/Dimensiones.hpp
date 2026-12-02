@@ -43,7 +43,7 @@ namespace dimensiones
     constexpr float SECU_ANCHO = MODULO_ANCHO_08_HP;
     constexpr float SECU_ALTURA = MODULO_ALTURA_3_U;
 
-    constexpr float SUMA_ANCHO = MODULO_ANCHO_04_HP;
+    constexpr float SUMA_ANCHO = MODULO_ANCHO_05_HP;
     constexpr float SUMA_ALTURA = MODULO_ALTURA_3_U;
 
 }
