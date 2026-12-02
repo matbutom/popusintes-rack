@@ -20,6 +20,7 @@ extern Plugin *pluginInstance;
 
 // modulos
 extern Model *modeloAtaconso;
+extern Model *modeloAtenu;
 extern Model *modeloCompa;
 extern Model *modeloEnvo;
 extern Model *modeloPane;

@@ -19,6 +19,9 @@ namespace dimensiones
     constexpr float ATACONSO_ANCHO = MODULO_ANCHO_04_HP;
     constexpr float ATACONSO_ALTURA = MODULO_ALTURA_3_U;
 
+    constexpr float ATENU_ANCHO = MODULO_ANCHO_05_HP;
+    constexpr float ATENU_ALTURA = MODULO_ALTURA_3_U;
+
     constexpr float COMPA_ANCHO = MODULO_ANCHO_04_HP;
     constexpr float COMPA_ALTURA = MODULO_ALTURA_3_U;
 

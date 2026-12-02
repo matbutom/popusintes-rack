@@ -14,6 +14,10 @@ Este repositorio aloja versiones en Eurorack virtual para ser usadas en el softw
 
 ## Módulos
 
+### atenu
+
+Atenuadores pasivos. Versión virtual de [atenu](https://github.com/piruetasxyz/atenu).
+
 ### compa
 
 Comparadores
