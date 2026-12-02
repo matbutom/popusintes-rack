@@ -17,6 +17,14 @@
       ]
     },
     {
+      "slug": "atenu",
+      "name": "atenu",
+      "description": "atenuadora pasiva doble",
+      "tags": [
+        "Attenuator"
+      ]
+    },
+    {
       "slug": "compa",
       "name": "compa",
       "description": "comparadora",
